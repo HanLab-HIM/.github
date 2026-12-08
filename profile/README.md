@@ -11,7 +11,7 @@
 
 ## AI and Chemical Measurement
 
-We use machine learning to connect molecular structure with measurable properties. In Da Han’s lab, we work in both directions. Chemical measurements help us model how DNA and RNA fold and bind their targets. Model predictions guide which sequences we design and test next.
+We develop AI models to predict how DNA and RNA fold and bind their targets. We use chemical measurements to test these predictions and refine our models, then use the models to select new sequences for experimental testing.
 
 ### Computational research
 
