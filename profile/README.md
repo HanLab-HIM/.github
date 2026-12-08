@@ -3,8 +3,10 @@
 </p>
 <h1 align="center">Han Lab · 韩达课题组</h1>
 <p align="center">
-  <strong>Hangzhou Institute of Medicine, Chinese Academy of Sciences</strong><br>
-  <a href="https://hanlab.net/">Lab website</a>　·　<a href="https://hanlab.net/yjfx">Research</a>　·　<a href="https://hanlab.net/yjcg">Publications</a>　·　<a href="https://github.com/orgs/HanLab-HIM/repositories">Repositories</a>
+  <strong>Hangzhou Institute of Medicine, Chinese Academy of Sciences</strong>
+</p>
+<p align="center">
+  <a href="https://hanlab.net/"><img alt="Lab website" src="https://img.shields.io/badge/Lab%20website-263EAB?style=for-the-badge&amp;logo=safari&amp;logoColor=white"></a> &nbsp; <a href="https://hanlab.net/yjfx"><img alt="Research" src="https://img.shields.io/badge/Research-2055B5?style=for-the-badge&amp;logo=openaccess&amp;logoColor=white"></a> &nbsp; <a href="https://hanlab.net/yjcg"><img alt="Publications" src="https://img.shields.io/badge/Publications-116AA6?style=for-the-badge&amp;logo=googlescholar&amp;logoColor=white"></a> &nbsp; <a href="https://github.com/orgs/HanLab-HIM/repositories"><img alt="Repositories" src="https://img.shields.io/badge/Repositories-125C82?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
 </p>
 
 We study how DNA and RNA recognize molecules, fold into functional shapes and process information. In Da Han’s lab, we combine chemical biology, biophysics and machine learning to design nucleic acids, build artificial biological systems and develop molecular diagnostics.
